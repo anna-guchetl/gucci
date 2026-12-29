@@ -10,14 +10,14 @@
       src: url("biblioteka-assets/a001.ttf") format("truetype");
       font-weight: 300 700;
       font-style: normal;
-      font-display: swap;
+      font-display: optional;
     }
     @font-face {
       font-family: "Manrope";
       src: url("biblioteka-assets/a002.ttf") format("truetype");
       font-weight: 200 800;
       font-style: normal;
-      font-display: swap;
+      font-display: optional;
     }
     :root {
       --rose: #FFCEC5;
@@ -39,6 +39,12 @@
     }
     body.sheet-open { overflow: hidden; }
     .view[hidden] { display: none !important; }
+    img { background-color: var(--champagne); }
+    .hero-card {
+      aspect-ratio: 2 / 1;
+      object-fit: cover;
+      object-position: center 28%;
+    }
     .guide-phone {
       display: flex;
       flex-direction: column;
@@ -1811,9 +1817,15 @@ body.sheet-open { overflow: hidden; }
       display: block;
       width: 100%;
       height: auto;
+      aspect-ratio: 420 / 536;
+      object-fit: cover;
+      object-position: center top;
       border-radius: 14px;
       margin: 0 0 12px;
       background: var(--champagne);
+    }
+#view-research .formula-photo {
+      aspect-ratio: 860 / 560;
     }
 #view-research .doctorpro-photo {
       margin-top: 12px;
@@ -1848,7 +1860,8 @@ body.sheet-open { overflow: hidden; }
 #view-research .seal {
       display: block;
       width: 112px;
-      height: auto;
+      height: 112px;
+      object-fit: contain;
       margin: 0 auto 10px;
     }
 #view-research .card .confirm-label {
@@ -2148,6 +2161,7 @@ body.sheet-open { overflow: hidden; }
       flex: 0 0 100%;
       width: 100%;
       min-width: 100%;
+      min-height: 220px;
       box-sizing: border-box;
       padding: 16px;
       border-radius: 30px;
@@ -2666,7 +2680,7 @@ body.sheet-open { overflow: hidden; }
   <div class="device">
 <section class="view" id="view-home" data-view="home" hidden>
 <div class="phone">
-    <img class="hero-card" data-reuse-src="1" src="biblioteka-assets/a003.jpg" alt="Библиотека врача Blissko" decoding="async" fetchpriority="high">
+    <img width="860" height="430" class="hero-card" data-reuse-src="1" src="biblioteka-assets/a003.jpg" alt="Библиотека врача Blissko" decoding="async" fetchpriority="high">
 
     <div class="body">
       <section class="news" aria-label="Новостная лента">
@@ -2760,7 +2774,7 @@ body.sheet-open { overflow: hidden; }
 </section>
 <section class="view" id="view-library" data-view="library" hidden>
 <div class="phone">
-    <img class="hero-card" src="biblioteka-assets/a007.jpg" alt="Научные книги и документы" decoding="async" loading="lazy">
+    <img width="860" height="430" class="hero-card" src="biblioteka-assets/a007.jpg" alt="Научные книги и документы" decoding="async" fetchpriority="high">
     <div class="body">
       <h1 class="copy-all">Документы</h1>
       <p class="library-lead copy-all">Материалы для практики врача</p>
@@ -2853,7 +2867,7 @@ body.sheet-open { overflow: hidden; }
 </section>
 <section class="view" id="view-guides" data-view="guides" hidden>
 <div class="phone">
-    <img class="hero-card" data-reuse-src="8" src="biblioteka-assets/a010.jpg" alt="Беременный живот" decoding="async" loading="lazy">
+    <img width="860" height="430" class="hero-card" data-reuse-src="8" src="biblioteka-assets/a010.jpg" alt="Беременный живот" decoding="async" fetchpriority="high">
 
     <div class="body">
       <a class="back" href="#library">← К разделам</a>
@@ -2926,7 +2940,7 @@ body.sheet-open { overflow: hidden; }
 </section>
 <section class="view" id="view-articles" data-view="articles" hidden>
 <div class="phone">
-    <img class="hero-card" data-reuse="6" src="biblioteka-assets/a008.gif" alt="Научные статьи" decoding="async" loading="lazy">
+    <img width="860" height="430" class="hero-card" data-reuse="6" src="biblioteka-assets/a008.gif" alt="Научные статьи" decoding="async" fetchpriority="high">
 
     <div class="body">
       <a class="back" href="#library">← К разделам</a>
@@ -2960,7 +2974,7 @@ body.sheet-open { overflow: hidden; }
 </section>
 <section class="view" id="view-conferences" data-view="conferences" hidden>
 <div class="phone">
-    <img class="hero-card" data-reuse="7" src="biblioteka-assets/a008.gif" alt="Онлайн-конференция" decoding="async" loading="lazy">
+    <img width="860" height="430" class="hero-card" data-reuse="7" src="biblioteka-assets/a008.gif" alt="Онлайн-конференция" decoding="async" fetchpriority="high">
 
     <div class="body">
       <a class="back" href="#library">← К разделам</a>
@@ -2997,7 +3011,7 @@ body.sheet-open { overflow: hidden; }
 </section>
 <section class="view" id="view-research" data-view="research" hidden>
 <div class="phone">
-    <img class="hero-card" data-reuse-src="9" src="biblioteka-assets/a011.jpg" alt="Лаборатория" decoding="async" loading="lazy">
+    <img width="860" height="430" class="hero-card" data-reuse-src="9" src="biblioteka-assets/a011.jpg" alt="Лаборатория" decoding="async" fetchpriority="high">
 
     <div class="body">
       <header>
@@ -3673,7 +3687,7 @@ body.sheet-open { overflow: hidden; }
 </section>
 <section class="view" id="view-contacts" data-view="contacts" hidden>
 <div class="phone">
-    <img class="hero-card" data-reuse-src="44" src="biblioteka-assets/a046.jpg" alt="Средства Blissko" decoding="async" loading="lazy">
+    <img width="860" height="430" class="hero-card" data-reuse-src="44" src="biblioteka-assets/a046.jpg" alt="Средства Blissko" decoding="async" fetchpriority="high">
 
     <div class="body">
       <header>
@@ -9718,9 +9732,6 @@ document.querySelectorAll("[data-awaiting-url]").forEach(function (link) {
 
       function scheduleMeasure() {
         measure();
-        window.requestAnimationFrame(measure);
-        window.setTimeout(measure, 120);
-        window.setTimeout(measure, 400);
       }
 
       scheduleMeasure();
